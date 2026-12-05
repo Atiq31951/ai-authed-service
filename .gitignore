@@ -1,0 +1,41 @@
+# Docs stay local (plan, implementation log, reviews)
+docs/
+
+# Dependencies
+node_modules/
+
+# Environment (never commit secrets; keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Keys (JWT signing keys)
+*.pem
+*.key
+keys/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Test / coverage output
+coverage/
+.nyc_output/
+
+# Build / cache
+dist/
+.cache/
+.eslintcache
+
+# Docker local data
+.docker-data/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Claude Code local settings
+.claude/settings.local.json
